@@ -124,7 +124,7 @@ fn answer(
             }
             Held::Txt(records) => {
                 for strings in records {
-                    let data = TXT::new(strings.iter().map(|s| (*s).to_owned()).collect());
+                    let data = TXT::try_new(strings.iter().map(|s| s.as_bytes())).unwrap();
                     response
                         .answers
                         .push(Record::from_rdata(owner.clone(), 60, RData::TXT(data)));
