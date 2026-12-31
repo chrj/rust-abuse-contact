@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0](https://github.com/chrj/rust-abuse-contact/compare/v0.4.5...v0.5.0) - 2026-12-31
+
+### Added
+
+- offer a post-quantum key exchange ([#43](https://github.com/chrj/rust-abuse-contact/pull/43))
+
 ## [0.4.0](https://github.com/chrj/rust-abuse-contact/compare/v0.3.0...v0.4.0) - 2026-10-26
 
 ### Added
