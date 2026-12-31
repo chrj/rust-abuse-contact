@@ -229,6 +229,14 @@ The client also refuses a redirect from HTTPS to HTTP, and stops after five redi
 
 Build a client with `Destinations::Any` only for a registry mirror that you run.
 
+## TLS
+
+The client uses the certificate store of the operating system. In a small container
+image, install the CA certificates (the `ca-certificates` package on Debian and Alpine).
+
+The client offers the post-quantum key exchange X25519MLKEM768. The server selects the
+key exchange, so the connection uses it only if the server supports it.
+
 ## Sources
 
 | Source | Target | What it gives |
