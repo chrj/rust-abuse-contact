@@ -15,7 +15,7 @@ allow = [
     "BSD-3-Clause",
     # webpki-roots, which carries the Mozilla root certificate store.
     "CDLA-Permissive-2.0",
-    # ring, rustls-webpki and untrusted, under the rustls stack.
+    # aws-lc-rs, rustls-webpki and untrusted, under the rustls stack.
     "ISC",
     "MIT",
     # unicode-ident, which carries tables derived from the Unicode database.
